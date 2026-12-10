@@ -48,6 +48,48 @@ const aboutSidebarEn = [
   }
 ]
 
+// ?theme=light|dark is the app's own appearance: stored where VitePress keeps
+// the reader's choice (its dark-mode check reads it in a build) and applied at
+// once, since the dev server adds head scripts only after the theme has read
+// the old value.
+const EMBED_SCRIPT = `try {
+  const query = new URLSearchParams(location.search)
+  if (query.has('embed')) sessionStorage.setItem('ub-embed', '1')
+  if (sessionStorage.getItem('ub-embed')) {
+    document.documentElement.classList.add('embed')
+    // A link to another page is a real navigation, not the router's in-page
+    // swap, so the app sees it and opens it in a page (or browser) of its own.
+    // In the web app's iframe it is posted to the app instead, which does the
+    // same. Anchors within this page still scroll here. The router also listens on
+    // window in capture and may run first (the dev server adds this script
+    // late) and push the new path, so compare with the path this page loaded at.
+    const here = location.pathname
+    window.addEventListener('click', (e) => {
+      const a = e.target instanceof Element && e.target.closest('a[href]')
+      if (!a || e.button !== 0) return
+      const to = new URL(a.href, location.href)
+      if (to.origin === location.origin && to.pathname === here) return
+      e.preventDefault()
+      e.stopImmediatePropagation()
+      // The router got there first and swapped this page: swap it back.
+      if (location.pathname !== here) history.back()
+      if (window.parent !== window) window.parent.postMessage({ type: 'uc-link', href: to.href }, '*')
+      else location.href = to.href
+    }, true)
+    // The web app cannot read a framed page's title ("Page | Site"): send it.
+    if (window.parent !== window) {
+      window.addEventListener('load', () => {
+        window.parent.postMessage({ type: 'uc-title', title: document.title.split(' | ')[0].trim() }, '*')
+      })
+    }
+  }
+  const theme = query.get('theme')
+  if (theme === 'light' || theme === 'dark') {
+    localStorage.setItem('vitepress-theme-appearance', theme)
+    document.documentElement.classList.toggle('dark', theme === 'dark')
+  }
+} catch {}`
+
 export default defineConfig({
   title: 'UniBooks 說明中心',
   titleTemplate: ':title | UniBooks 說明中心',
@@ -58,6 +100,7 @@ export default defineConfig({
 
   // Served by the app, so the two sites share one set of icons.
   head: [
+    ['script', {}, EMBED_SCRIPT],
     ['link', { rel: 'icon', href: `${APP_ORIGIN}/favicon.ico`, sizes: '48x48' }],
     ['link', { rel: 'icon', type: 'image/png', sizes: '48x48', href: `${APP_ORIGIN}/icons/favicon-48x48.png` }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${APP_ORIGIN}/icons/favicon.svg` }],
