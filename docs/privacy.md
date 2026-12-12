@@ -31,7 +31,7 @@ UniBooks（以下簡稱「本平台」）重視你的隱私。本聲明說明我
 
 **Google API Services User Data Policy (Limited Use)**: UniBooks' use and transfer of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. We do not use Google user data to develop, improve or train generalized AI or machine-learning models. If we ever want to use Google user data in a new way, we will update this policy and ask for your consent first.
 
-**Security and your rights**: HTTPS everywhere, hashed passwords, least-privilege access. Under Taiwan's Personal Data Protection Act you may request access, copies, correction, deletion, or that we stop processing your data; we respond within 15 days.
+**Security and your rights**: HTTPS everywhere, hashed passwords, least-privilege access. Under Taiwan's Personal Data Protection Act you may request access, copies, correction, deletion, or that we stop processing your data; we respond to access and copy requests within 15 days and to correction, stop and deletion requests within 30 days.
 
 **Contact**: [support@unibooks.app](mailto:support@unibooks.app)
 
@@ -40,6 +40,28 @@ UniBooks（以下簡稱「本平台」）重視你的隱私。本聲明說明我
 ## 一、資料控制者與聯絡方式
 
 本平台由 CycleUni 團隊營運。關於個人資料的任何問題或請求，請來信：[support@unibooks.app](mailto:support@unibooks.app)。
+
+---
+
+## 一之一、個資法第 8 條告知事項
+
+依個資法第 8 條，我們在蒐集你的個人資料時，向你告知下列事項。各項細節見本聲明其他章節；登入用的帳號資料（電子郵件、姓名、語言偏好、學校驗證等）由 CycleUni 帳號蒐集與保存，另見《CycleUni 帳號隱私權聲明》。
+
+| 事項 | 內容 |
+| --- | --- |
+| **蒐集機關名稱** | CycleUni 團隊（UniBooks 的開發與營運者）【待確認：對外的正式名稱或登記主體】 |
+| **蒐集目的** | ① 帳號登入與身分識別；② 學校驗證；③ 處分（鎖定、暫停、停權）及申訴的處理；④ 稽核與資訊安全；⑤ 提供二手教科書的搜尋、刊登、媒合、聊天與訂單流程 |
+| **個人資料類別** | 電子郵件、姓名（顯示名稱）、學校、語言偏好、處分紀錄（你的帳號目前是否受限制及其類型、原因類別）、稽核紀錄（帶有你的內部帳號編號）、刊登與交易資料；完整清單見第二節 |
+| **利用期間** | 帳號存續期間，以及本聲明所列的保存期間。稽核紀錄 365 天；處分紀錄的保留期限見下方。【待確認：律師確認保留期限】 |
+| **利用地區** | 資料存放在 Cloudflare 等服務供應商的系統中，可能位於中華民國境內或境外 |
+| **利用對象** | 其他使用者（限第五節所述的範圍）、CycleUni 帳號（提供登入、學校驗證與處分狀態；UniBooks 只會收到帳號的處分／限制狀態與基本個人資料，**不會**經由處分狀態同步取得學號或電子郵件；你的學號與校園信箱不會經由處分狀態同步或事件通知提供給 UniBooks）、本平台的工作人員、服務供應商，以及依法有權調閱的機關 |
+| **利用方式** | 以電子方式儲存於資料庫，在上述目的範圍內查詢、比對與顯示 |
+| **你可行使的權利及方式** | 依個資法第 3 條，你可以查詢或請求閱覽、請求製給複製本、請求補充或更正、請求停止蒐集、處理或利用、請求刪除。寄信到 [support@unibooks.app](mailto:support@unibooks.app) 提出（CycleUni 帳號的請求寄 support@cycleuni.com）。查閱與複製本請求，我們於 15 日內答覆；更正、停止與刪除請求，於 30 日內答覆。必要時可各延長同樣的期間，並會以書面告知理由 |
+| **不提供個人資料的影響** | 你可以不提供，但不提供登入所需的資料（例如電子郵件）時，我們無法建立你的 UniBooks 帳號，你也無法以 CycleUni 帳號登入本平台；不提供學校驗證資料時，你無法使用本平台要求驗證後才開放的功能 |
+
+**處分紀錄的保留**：處分（鎖定、暫停、停權）的完整紀錄由 CycleUni 帳號保存；UniBooks 保存的是你帳號目前的限制狀態，與你在本平台的帳號資料一併處理。CycleUni 帳號的處分紀錄，在帳號仍存在時，處分結束後再保留 2 年，沒有結束日的永久停權由工作人員至少每 2 年複審一次；帳號已刪除時，只保留處分骨架（類型、原因類別、起訖日期），在刪除帳號與處分結束兩者中較晚者之後 1 年清除，對你顯示的說明與內部備註等自由文字在刪除帳號時清除。目的是處理申訴與判斷是否反覆違規。【待確認：律師確認保留期限】
+
+我們保存的處分紀錄與稽核紀錄，即使已不含你的電子郵件與姓名，因為仍帶有你的內部帳號編號，**仍然是個人資料**，不是匿名資料，仍適用本聲明與個資法。
 
 ---
 
@@ -127,7 +149,7 @@ Google 使用者資料**不會**傳送給 Google Analytics，也不會提供給�
 
 - Google 使用者資料於你的 UniBooks 帳號存續期間保存。
 - **刪除帳號**：你可以在「帳號設定」中直接刪除帳號。刪除時我們會**立即**刪除你的 Google 帳號連結紀錄（包含上表所有 Google 資料），並清除帳號上的電子郵件、姓名與頭像，同時撤銷所有登入憑證。
-- **只撤銷 Google 存取權**：你可以隨時到 [Google 帳戶權限頁面](https://myaccount.google.com/permissions)移除 UniBooks。之後我們無法再以 Google 登入你的帳號，也不會再收到你的任何 Google 資料；若要一併刪除已儲存的資料，請刪除帳號或來信 [support@unibooks.app](mailto:support@unibooks.app)，我們會於 15 日內處理。
+- **只撤銷 Google 存取權**：你可以隨時到 [Google 帳戶權限頁面](https://myaccount.google.com/permissions)移除 UniBooks。之後我們無法再以 Google 登入你的帳號，也不會再收到你的任何 Google 資料；若要一併刪除已儲存的資料，請刪除帳號或來信 [support@unibooks.app](mailto:support@unibooks.app)，我們會於 30 日內處理。
 
 ### Limited Use 聲明
 
@@ -228,7 +250,7 @@ UniBooks 使用與傳輸從 Google API 取得的資訊，將遵守 [Google API �
 - 請求停止蒐集、處理或利用；
 - 請求刪除。
 
-**行使方式**：多數資料可直接於「帳號設定」查看與修改，包含通知偏好與帳號刪除。其他請求請寄信至 [support@unibooks.app](mailto:support@unibooks.app)，並附上註冊信箱以便核對身分。我們將於 **15 日內**回覆，必要時得延長，並會告知理由。
+**行使方式**：多數資料可直接於「帳號設定」查看與修改，包含通知偏好與帳號刪除。其他請求請寄信至 [support@unibooks.app](mailto:support@unibooks.app)，並附上註冊信箱以便核對身分。查閱與複製本請求，我們將於 **15 日內**答覆；更正、停止蒐集處理利用與刪除請求，於 **30 日內**答覆。必要時各可延長同樣的期間，並會以書面告知理由。
 
 依法我們得因法令要求或執行業務所必須而拒絕部分請求（例如為處理爭議所必要之紀錄），屆時會說明原因。你不提供必要資料，或要求刪除、停止使用必要資料時，我們可能無法繼續提供全部或部分服務。
 

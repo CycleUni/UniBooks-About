@@ -14,6 +14,28 @@ The Platform is operated by the CycleUni team. For any question or request about
 
 ---
 
+## 1A. Notice Under Article 8 of the PDPA
+
+Under Article 8 of the PDPA, we give you the following information when we collect your personal data. Details are in the other sections. The account data used to sign in (email, name, language preference, school verification and so on) is collected and kept by the CycleUni Account; see the CycleUni Account Privacy Policy.
+
+| Item | Content |
+| --- | --- |
+| **Collecting party** | The CycleUni team (who builds and runs UniBooks) [TO BE CONFIRMED: official name or registered entity] |
+| **Purposes** | (1) Account sign-in and identification; (2) school verification; (3) handling sanctions (locks, suspensions, bans) and appeals; (4) audit and security; (5) providing second-hand textbook search, listing, matching, chat and the order flow |
+| **Categories of personal data** | Email, name (display name), school, language preference, sanction records (whether your account is currently restricted, and the type and reason category), audit records (carrying your internal account id), listing and transaction data; the full list is in section 2 |
+| **Period of use** | While the account exists, plus the retention periods in this policy. Audit records: 365 days; sanction-record retention is below. [TO BE CONFIRMED: lawyer to confirm retention periods] |
+| **Area of use** | Data is held on systems of service providers such as Cloudflare, which may be located inside or outside the Republic of China (Taiwan) |
+| **Recipients** | Other users (limited to what section 5 describes), the CycleUni Account (which provides sign-in, school verification and sanction state; UniBooks receives only the account's sanction or restriction state and basic profile data, and does **not** receive your student number or email through sanction-state sync; your student number and campus email are not provided to UniBooks through standing sync or event notices), this Platform's staff, service providers, and authorities entitled by law |
+| **Method of use** | Stored electronically in databases, and searched, compared and displayed within the purposes above |
+| **Your rights and how to use them** | Under Article 3 of the PDPA you may ask to inquire about or review your data, ask for a copy, ask to add to or correct it, ask us to stop collecting, processing or using it, and ask to delete it. Email [support@unibooks.app](mailto:support@unibooks.app) (for requests about the CycleUni Account, support@cycleuni.com). We reply to access and copy requests within 15 days, and to correction, stop and deletion requests within 30 days. Where needed, each period may be extended by the same length, and we will tell you the reason in writing |
+| **Effect of not providing data** | You may decline, but without the data needed to sign in, such as your email, we cannot create your UniBooks account and you cannot sign in with a CycleUni Account; without school-verification data you cannot use features this Platform opens only after verification |
+
+**Retention of sanction records**: the full record of a sanction (lock, suspension, ban) is kept by the CycleUni Account; UniBooks keeps your account's current restriction state, handled together with your account data on this Platform. In the CycleUni Account, while the account exists a sanction record is kept for 2 years after the sanction ends, and a permanent ban with no end date is reviewed by staff at least every 2 years; after the account is deleted, only the sanction skeleton (type, reason category, dates) is kept and is erased 1 year after the later of account deletion and the end of the sanction, and free text such as the note shown to you and the internal note is cleared at deletion. Purpose: handling appeals and judging repeated breaches. [TO BE CONFIRMED: lawyer to confirm retention periods]
+
+The sanction and audit records we keep are **still personal data**, not anonymous data, even when they no longer carry your email and name, because they still carry your internal account id. This policy and the PDPA continue to apply to them.
+
+---
+
 ## 2. What We Collect
 
 ### 2.1 Data you provide
@@ -98,7 +120,7 @@ Google user data is **not** sent to Google Analytics and is not given to any adv
 
 - Google user data is kept while your UniBooks account exists.
 - **Deleting your account**: you can delete it directly in Account Settings. We **immediately** delete your Google account-link record (all Google data in the table above), clear the email, name and avatar on your account, and revoke all sign-in tokens.
-- **Revoking Google access only**: you can remove UniBooks at your [Google Account permissions page](https://myaccount.google.com/permissions) at any time. We can then no longer sign you in with Google and receive no further Google data from you. To also delete what we have stored, delete your account or email [support@unibooks.app](mailto:support@unibooks.app); we act within 15 days.
+- **Revoking Google access only**: you can remove UniBooks at your [Google Account permissions page](https://myaccount.google.com/permissions) at any time. We can then no longer sign you in with Google and receive no further Google data from you. To also delete what we have stored, delete your account or email [support@unibooks.app](mailto:support@unibooks.app); we act within 30 days.
 
 ### Limited Use disclosure
 
@@ -199,7 +221,7 @@ Under the PDPA you may, regarding your own personal data:
 - request that we stop collecting, processing or using it;
 - request deletion.
 
-**How to exercise them**: most data can be viewed and edited in Account Settings, including notification preferences and account deletion. For other requests, email [support@unibooks.app](mailto:support@unibooks.app) from your registered address so we can verify your identity. We respond within **15 days**, and if we need more time we will tell you why.
+**How to exercise them**: most data can be viewed and edited in Account Settings, including notification preferences and account deletion. For other requests, email [support@unibooks.app](mailto:support@unibooks.app) from your registered address so we can verify your identity. We respond to access and copy requests within **15 days**, and to correction, stop-processing and deletion requests within **30 days**. Where needed, each period may be extended by the same length, and we will tell you the reason in writing.
 
 We may decline part of a request where the law requires or business operation necessitates it (for example records needed to resolve a dispute), and will explain the reason. If you withhold required data or ask us to delete or stop using data we need, we may be unable to provide all or part of the service.
 
