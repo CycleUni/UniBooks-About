@@ -146,7 +146,7 @@ If you violate these Terms, we may, depending on severity and without prior noti
 - suspend or permanently terminate your account;
 - reserve our legal rights and, as the law allows, report to or provide information to the authorities.
 
-If you disagree with an action, email [services@unibooks.app](mailto:services@unibooks.app) and we will make reasonable efforts to review it.
+If you disagree with an action, email [support@unibooks.app](mailto:support@unibooks.app) and we will make reasonable efforts to review it.
 
 ---
 
@@ -194,4 +194,4 @@ We may amend these Terms for legal or service reasons. Amended Terms are posted 
 
 ---
 
-Questions? See the [FAQ](/en/faq) or email [services@unibooks.app](mailto:services@unibooks.app).
+Questions? See the [FAQ](/en/faq) or email [support@unibooks.app](mailto:support@unibooks.app).

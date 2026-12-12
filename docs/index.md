@@ -56,5 +56,5 @@ UniBooks 是專為**台灣大專院校學生**打造的二手教科書搜尋與�
 - **需要登入的功能**：瀏覽書籍不需登入；刊登、下單與聊天需要登入，並先驗證 `.edu.tw` 學校信箱。任何信箱或 Google 帳號都能註冊，登入方式有密碼、Google 與通行密鑰（passkey）。
 - **Google 登入**：若你選擇以 Google 登入，UniBooks 僅取得你的電子郵件、姓名與頭像，用來建立並識別你的帳號，不會存取任何其他 Google 資料。詳見[隱私權聲明](/privacy)。
 
-[隱私權聲明](/privacy) ｜ [服務條款](/terms) ｜ 聯絡：[services@unibooks.app](mailto:services@unibooks.app)
+[隱私權聲明](/privacy) ｜ [服務條款](/terms) ｜ 聯絡：[support@unibooks.app](mailto:support@unibooks.app)
 

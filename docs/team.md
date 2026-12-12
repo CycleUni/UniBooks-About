@@ -37,7 +37,7 @@ const members = [
     <template #title>聯絡我們</template>
     <template #lead>
       帳號、交易或個人資料相關問題，請寄信至
-      <a href="mailto:services@unibooks.app">services@unibooks.app</a>。
+      <a href="mailto:support@unibooks.app">support@unibooks.app</a>。
     </template>
   </VPTeamPageSection>
 </VPTeamPage>

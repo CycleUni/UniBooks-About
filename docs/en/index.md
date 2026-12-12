@@ -56,5 +56,5 @@ UniBooks is a second-hand textbook search and matching platform built for **univ
 - **Features that need an account**: browsing books requires no sign-in; listing, ordering and chat require signing in and verifying a school `.edu.tw` email. Any email address or a Google account can be used to sign up, and you can sign in with a password, Google or a passkey.
 - **Sign in with Google**: if you choose it, UniBooks receives only your email address, name and avatar, used solely to create and identify your account. We do not access any other Google data. See the [Privacy Policy](/en/privacy).
 
-[Privacy Policy](/en/privacy) | [Terms of Service](/en/terms) | Contact: [services@unibooks.app](mailto:services@unibooks.app)
+[Privacy Policy](/en/privacy) | [Terms of Service](/en/terms) | Contact: [support@unibooks.app](mailto:support@unibooks.app)
 

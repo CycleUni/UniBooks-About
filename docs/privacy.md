@@ -27,19 +27,19 @@ UniBooks（以下簡稱「本平台」）重視你的隱私。本聲明說明我
 
 **How we share it**: we do not sell, rent or transfer personal data. We share it only with the service providers needed to operate the service (cloud hosting and storage, email delivery, analytics and session replays, error monitoring), where required by law, or with your consent. Other users see only your nickname, avatar, school and listings; your email is never shown publicly.
 
-**Retention and deletion**: data is kept while your account exists. Deleting your account in Account Settings immediately deletes your Google link record (all Google user data above) and clears your email, name and avatar. You can also email [services@unibooks.app](mailto:services@unibooks.app); you can also revoke access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
+**Retention and deletion**: data is kept while your account exists. Deleting your account in Account Settings immediately deletes your Google link record (all Google user data above) and clears your email, name and avatar. You can also email [support@unibooks.app](mailto:support@unibooks.app); you can also revoke access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
 **Google API Services User Data Policy (Limited Use)**: UniBooks' use and transfer of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. We do not use Google user data to develop, improve or train generalized AI or machine-learning models. If we ever want to use Google user data in a new way, we will update this policy and ask for your consent first.
 
 **Security and your rights**: HTTPS everywhere, hashed passwords, least-privilege access. Under Taiwan's Personal Data Protection Act you may request access, copies, correction, deletion, or that we stop processing your data; we respond within 15 days.
 
-**Contact**: [services@unibooks.app](mailto:services@unibooks.app)
+**Contact**: [support@unibooks.app](mailto:support@unibooks.app)
 
 ---
 
 ## 一、資料控制者與聯絡方式
 
-本平台由 CycleUni 團隊營運。關於個人資料的任何問題或請求，請來信：[services@unibooks.app](mailto:services@unibooks.app)。
+本平台由 CycleUni 團隊營運。關於個人資料的任何問題或請求，請來信：[support@unibooks.app](mailto:support@unibooks.app)。
 
 ---
 
@@ -127,7 +127,7 @@ Google 使用者資料**不會**傳送給 Google Analytics，也不會提供給�
 
 - Google 使用者資料於你的 UniBooks 帳號存續期間保存。
 - **刪除帳號**：你可以在「帳號設定」中直接刪除帳號。刪除時我們會**立即**刪除你的 Google 帳號連結紀錄（包含上表所有 Google 資料），並清除帳號上的電子郵件、姓名與頭像，同時撤銷所有登入憑證。
-- **只撤銷 Google 存取權**：你可以隨時到 [Google 帳戶權限頁面](https://myaccount.google.com/permissions)移除 UniBooks。之後我們無法再以 Google 登入你的帳號，也不會再收到你的任何 Google 資料；若要一併刪除已儲存的資料，請刪除帳號或來信 [services@unibooks.app](mailto:services@unibooks.app)，我們會於 15 日內處理。
+- **只撤銷 Google 存取權**：你可以隨時到 [Google 帳戶權限頁面](https://myaccount.google.com/permissions)移除 UniBooks。之後我們無法再以 Google 登入你的帳號，也不會再收到你的任何 Google 資料；若要一併刪除已儲存的資料，請刪除帳號或來信 [support@unibooks.app](mailto:support@unibooks.app)，我們會於 15 日內處理。
 
 ### Limited Use 聲明
 
@@ -228,7 +228,7 @@ UniBooks 使用與傳輸從 Google API 取得的資訊，將遵守 [Google API �
 - 請求停止蒐集、處理或利用；
 - 請求刪除。
 
-**行使方式**：多數資料可直接於「帳號設定」查看與修改，包含通知偏好與帳號刪除。其他請求請寄信至 [services@unibooks.app](mailto:services@unibooks.app)，並附上註冊信箱以便核對身分。我們將於 **15 日內**回覆，必要時得延長，並會告知理由。
+**行使方式**：多數資料可直接於「帳號設定」查看與修改，包含通知偏好與帳號刪除。其他請求請寄信至 [support@unibooks.app](mailto:support@unibooks.app)，並附上註冊信箱以便核對身分。我們將於 **15 日內**回覆，必要時得延長，並會告知理由。
 
 依法我們得因法令要求或執行業務所必須而拒絕部分請求（例如為處理爭議所必要之紀錄），屆時會說明原因。你不提供必要資料，或要求刪除、停止使用必要資料時，我們可能無法繼續提供全部或部分服務。
 
@@ -254,4 +254,4 @@ UniBooks 使用與傳輸從 Google API 取得的資訊，將遵守 [Google API �
 
 ## 十二、聯絡我們
 
-對本聲明有任何疑問、意見或申訴，請寄信至 [services@unibooks.app](mailto:services@unibooks.app)。相關條件亦請參閱[服務條款](/terms)。
+對本聲明有任何疑問、意見或申訴，請寄信至 [support@unibooks.app](mailto:support@unibooks.app)。相關條件亦請參閱[服務條款](/terms)。

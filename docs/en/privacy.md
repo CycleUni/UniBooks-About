@@ -10,7 +10,7 @@ By using the Platform you acknowledge that you have read this policy. If you do 
 
 ## 1. Who We Are
 
-The Platform is operated by the CycleUni team. For any question or request about your personal data, write to [services@unibooks.app](mailto:services@unibooks.app).
+The Platform is operated by the CycleUni team. For any question or request about your personal data, write to [support@unibooks.app](mailto:support@unibooks.app).
 
 ---
 
@@ -98,7 +98,7 @@ Google user data is **not** sent to Google Analytics and is not given to any adv
 
 - Google user data is kept while your UniBooks account exists.
 - **Deleting your account**: you can delete it directly in Account Settings. We **immediately** delete your Google account-link record (all Google data in the table above), clear the email, name and avatar on your account, and revoke all sign-in tokens.
-- **Revoking Google access only**: you can remove UniBooks at your [Google Account permissions page](https://myaccount.google.com/permissions) at any time. We can then no longer sign you in with Google and receive no further Google data from you. To also delete what we have stored, delete your account or email [services@unibooks.app](mailto:services@unibooks.app); we act within 15 days.
+- **Revoking Google access only**: you can remove UniBooks at your [Google Account permissions page](https://myaccount.google.com/permissions) at any time. We can then no longer sign you in with Google and receive no further Google data from you. To also delete what we have stored, delete your account or email [support@unibooks.app](mailto:support@unibooks.app); we act within 15 days.
 
 ### Limited Use disclosure
 
@@ -199,7 +199,7 @@ Under the PDPA you may, regarding your own personal data:
 - request that we stop collecting, processing or using it;
 - request deletion.
 
-**How to exercise them**: most data can be viewed and edited in Account Settings, including notification preferences and account deletion. For other requests, email [services@unibooks.app](mailto:services@unibooks.app) from your registered address so we can verify your identity. We respond within **15 days**, and if we need more time we will tell you why.
+**How to exercise them**: most data can be viewed and edited in Account Settings, including notification preferences and account deletion. For other requests, email [support@unibooks.app](mailto:support@unibooks.app) from your registered address so we can verify your identity. We respond within **15 days**, and if we need more time we will tell you why.
 
 We may decline part of a request where the law requires or business operation necessitates it (for example records needed to resolve a dispute), and will explain the reason. If you withhold required data or ask us to delete or stop using data we need, we may be unable to provide all or part of the service.
 
@@ -225,6 +225,6 @@ We may revise this policy for legal, service or operational reasons. Changes are
 
 ## 12. Contact
 
-Questions, comments or complaints about this policy: [services@unibooks.app](mailto:services@unibooks.app). See also our [Terms of Service](/en/terms).
+Questions, comments or complaints about this policy: [support@unibooks.app](mailto:support@unibooks.app). See also our [Terms of Service](/en/terms).
 
 > The Traditional Chinese version prevails if the two versions differ.

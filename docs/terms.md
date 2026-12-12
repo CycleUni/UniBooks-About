@@ -146,7 +146,7 @@
 - 暫停或永久終止帳號；
 - 保留法律追訴權利，並依法向主管機關通報或提供資料。
 
-被處置者若有異議，得寄信至 [services@unibooks.app](mailto:services@unibooks.app) 申訴，我們會盡合理努力審視。
+被處置者若有異議，得寄信至 [support@unibooks.app](mailto:support@unibooks.app) 申訴，我們會盡合理努力審視。
 
 ---
 
@@ -194,4 +194,4 @@
 
 ---
 
-如對本條款有任何疑問，請參閱[常見問題](/faq)，或來信：[services@unibooks.app](mailto:services@unibooks.app)。
+如對本條款有任何疑問，請參閱[常見問題](/faq)，或來信：[support@unibooks.app](mailto:support@unibooks.app)。
