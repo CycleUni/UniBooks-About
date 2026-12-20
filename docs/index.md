@@ -13,6 +13,10 @@ hero:
   name: "UniBooks"
   text: "全台學生的二手教科書夥伴"
   tagline: "台灣大專院校二手教科書 ISBN 搜尋與媒合平台"
+  image:
+    light: /mark.svg
+    dark: /mark-dark.svg
+    alt: UniBooks
   actions:
     - theme: brand
       text: 前往 UniBooks

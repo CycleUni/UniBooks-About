@@ -13,6 +13,10 @@ hero:
   name: "UniBooks"
   text: "Your Second-hand Textbook Marketplace"
   tagline: "Taiwan's university textbook search and matching platform"
+  image:
+    light: /mark.svg
+    dark: /mark-dark.svg
+    alt: UniBooks
   actions:
     - theme: brand
       text: Open UniBooks
