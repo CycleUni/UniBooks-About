@@ -6,6 +6,10 @@ import { defineConfig } from 'vitepress'
 const SITE_ORIGIN = 'https://unibooks.app/about'
 const APP_ORIGIN = 'https://unibooks.app'
 
+// The app's full mark (client/public/icons/logo-mark*.svg in CycleUni/UniBooks),
+// beside the title in the nav and as the home hero's image.
+const LOGO = { light: '/mark.svg', dark: '/mark-dark.svg', alt: '' }
+
 // This site is the help centre for unibooks.app, not the product. Its titles
 // say so, its home pages stay out of the index (see their frontmatter) and
 // every page names the app's Organization as publisher, so a search for the
@@ -144,6 +148,7 @@ export default defineConfig({
       titleTemplate: ':title | UniBooks 說明中心',
       description: 'UniBooks 使用指南、常見問題、服務條款與隱私權聲明',
       themeConfig: {
+        logo: LOGO,
         nav: [
           { text: '首頁', link: '/' },
           {
@@ -231,6 +236,7 @@ export default defineConfig({
       titleTemplate: ':title | UniBooks Help Center',
       description: 'UniBooks user guide, FAQ, terms of service and privacy policy',
       themeConfig: {
+        logo: LOGO,
         nav: [
           { text: 'Home', link: '/en/' },
           {

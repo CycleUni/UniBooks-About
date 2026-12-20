@@ -11,6 +11,10 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
+  // Pull-request builds run `wrangler preview`, which stops without this
+  // block. Empty is enough: this Worker has no bindings, and the assets above
+  // are used for previews too.
+  "previews": {},
   // A Workers Route, not a domain of its own: unibooks.app/about and below
   // come here, everything else on unibooks.app stays with the app's Worker.
   "routes": [

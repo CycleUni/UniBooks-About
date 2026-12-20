@@ -549,3 +549,40 @@ html.embed .VPContent.has-sidebar {
   padding-inline: 0;
 }
 
+
+/* ==========================================================================
+   Logo
+   ========================================================================== */
+
+.VPNavBarTitle .logo {
+  height: 26px;
+}
+
+/* The mark as a printed card: no glow behind it. */
+:root {
+  --vp-home-hero-image-background-image: none;
+  --vp-home-hero-image-filter: none;
+}
+
+.VPHero .image-container {
+  filter: none;
+}
+
+.VPHero .image-src {
+  max-width: 168px;
+  max-height: 168px;
+}
+
+@media (min-width: 640px) {
+  .VPHero .image-src {
+    max-width: 216px;
+    max-height: 216px;
+  }
+}
+
+@media (min-width: 960px) {
+  .VPHero .image-src {
+    max-width: 256px;
+    max-height: 256px;
+  }
+}
