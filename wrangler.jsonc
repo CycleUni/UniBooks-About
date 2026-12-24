@@ -18,7 +18,8 @@
   // A Workers Route, not a domain of its own: unibooks.app/about and below
   // come here, everything else on unibooks.app stays with the app's Worker.
   "routes": [
-    { "pattern": "unibooks.app/about", "zone_name": "unibooks.app" },
-    { "pattern": "unibooks.app/about/*", "zone_name": "unibooks.app" }
+    // No slash before the "*": a route is matched with the query, so "/about"
+    // and "/about/*" both miss /about?x=1 and the app's Worker answers it with the app.
+    { "pattern": "unibooks.app/about*", "zone_name": "unibooks.app" }
   ]
 }
