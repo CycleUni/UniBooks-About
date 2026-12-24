@@ -156,7 +156,7 @@ export default defineConfig({
             items: [
               { text: '新手上路', link: '/guide/getting-started' },
               { text: '搜尋書籍', link: '/guide/search' },
-              { text: '刊登販售', link: '/guide/listing' },
+              { text: '刊登賣書', link: '/guide/listing' },
               { text: '交易流程', link: '/guide/transactions' },
               { text: '到貨通知', link: '/guide/waitlist' }
             ]
@@ -181,7 +181,7 @@ export default defineConfig({
               items: [
                 { text: '新手上路', link: '/guide/getting-started' },
                 { text: '搜尋書籍', link: '/guide/search' },
-                { text: '刊登販售', link: '/guide/listing' },
+                { text: '刊登賣書', link: '/guide/listing' },
                 { text: '交易流程', link: '/guide/transactions' },
                 { text: '到貨通知', link: '/guide/waitlist' }
               ]
@@ -218,7 +218,7 @@ export default defineConfig({
         ],
 
         footer: {
-          message: '© 2026 CycleUni. All rights reserved.<br><a href="/privacy">隱私權聲明</a> · <a href="/terms">服務條款</a>',
+          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/privacy">隱私權聲明</a> · <a href="/about/terms">服務條款</a>',
         },
 
         returnToTopLabel: '回到頂部',
@@ -243,10 +243,10 @@ export default defineConfig({
             text: 'User Guide',
             items: [
               { text: 'Getting Started', link: '/en/guide/getting-started' },
-              { text: 'Search', link: '/en/guide/search' },
-              { text: 'Sell Books', link: '/en/guide/listing' },
-              { text: 'Transactions', link: '/en/guide/transactions' },
-              { text: 'Waitlist', link: '/en/guide/waitlist' }
+              { text: 'Finding a Book', link: '/en/guide/search' },
+              { text: 'Selling a Book', link: '/en/guide/listing' },
+              { text: 'Trading', link: '/en/guide/transactions' },
+              { text: 'Book Requests', link: '/en/guide/waitlist' }
             ]
           },
           {
@@ -268,10 +268,10 @@ export default defineConfig({
               text: 'User Guide',
               items: [
                 { text: 'Getting Started', link: '/en/guide/getting-started' },
-                { text: 'Search', link: '/en/guide/search' },
-                { text: 'Sell Books', link: '/en/guide/listing' },
-                { text: 'Transactions', link: '/en/guide/transactions' },
-                { text: 'Waitlist', link: '/en/guide/waitlist' }
+                { text: 'Finding a Book', link: '/en/guide/search' },
+                { text: 'Selling a Book', link: '/en/guide/listing' },
+                { text: 'Trading', link: '/en/guide/transactions' },
+                { text: 'Book Requests', link: '/en/guide/waitlist' }
               ]
             }
           ],
@@ -283,7 +283,7 @@ export default defineConfig({
         ],
 
         footer: {
-          message: '© 2026 CycleUni. All rights reserved.<br><a href="/en/privacy">Privacy Policy</a> · <a href="/en/terms">Terms of Service</a>',
+          message: '© 2026 CycleUni. All rights reserved.<br><a href="/about/en/privacy">Privacy Policy</a> · <a href="/about/en/terms">Terms of Service</a>',
         }
       }
     }

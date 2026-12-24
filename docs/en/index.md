@@ -33,31 +33,31 @@ hero:
 
 features:
   - icon: 📚
-    title: ISBN-Based Search
-    details: Find textbooks instantly by ISBN、title, or course name. All sellers collated onto one page — compare prices and conditions at a glance.
+    title: Find books by ISBN
+    details: Search by ISBN, title, course or professor. Every seller of the same book is on one page, so you can compare prices and condition directly.
   - icon: 🔔
-    title: Waitlist & Notifications
-    details: If your book isn't yet listed, subscribe to immediate notification when a seller posts it. "N people waiting" encourages more sellers to list their books.
+    title: Book requests
+    details: If nobody has listed the book you want, choose "Request this book" and we notify you when someone does. The book page also shows how many people are waiting.
   - icon: 🏫
-    title: Free Meetups
-    details: Meet on campus at zero fees. Built-in messaging makes it easy to arrange timing and location.
+    title: On-campus meetups, no fees
+    details: Agree a time and place with the seller in the chat, look at the book and pay in person. We charge no fees and don't handle payments.
   - icon: 🔍
-    title: Crystal-Clear Book Condition
-    details: Four-tier condition grading (like-new, good, marked, damaged) so buyers know exactly what they're getting.
+    title: Book condition
+    details: Sellers choose one of four conditions (New, Like new, Has notes or Damaged) and add photos of their own copy.
   - icon: 🎓
-    title: .edu.tw Student Verification
-    details: Only active university students may participate. Edu email auto-verification with per-semester renewal keeps the community trusted.
+    title: School verification
+    details: Verify your school with a school email (.edu.tw), and again every two years. After that you can list books and send messages.
   - icon: 🛡️
-    title: Report & Dispute System
-    details: Flag suspicious listings or sellers with one click. Dedicated support handles disputes to keep our campus marketplace safe and fair.
+    title: Reporting
+    details: Report a misleading listing or an inappropriate conversation from the page itself. Our staff review reports.
 ---
 
 ## What is UniBooks
 
 UniBooks is a second-hand textbook search and matching platform built for **university students in Taiwan**. This site is its help center; the app itself is at **[UniBooks — unibooks.app](https://unibooks.app/)**.
 
-- **Purpose**: students find the textbooks they need by ISBN, title or course, list books they no longer use, and arrange on-campus meetups with classmates through in-app chat. The platform only matches people — it never handles payments.
-- **Features that need an account**: browsing books requires no sign-in; listing, ordering and chat require signing in and verifying a school `.edu.tw` email. Any email address or a Google account can be used to sign up, and you can sign in with a password, Google or a passkey.
+- **Purpose**: students find the textbooks they need by ISBN, title or course, list the ones they no longer use, and arrange on-campus meetups in the chat. The platform only brings people together; it doesn't handle payments.
+- **Features that need an account**: browsing books requires no sign-in; listing, arranging meetups and chat require signing in and verifying a school email (.edu.tw). Any email address or a Google account can be used to sign up, and you can sign in with a password, Google or a passkey.
 - **Sign in with Google**: if you choose it, UniBooks receives only your email address, name and avatar, used solely to create and identify your account. We do not access any other Google data. See the [Privacy Policy](/en/privacy).
 
 [Privacy Policy](/en/privacy) | [Terms of Service](/en/terms) | Contact: [support@unibooks.app](mailto:support@unibooks.app)

@@ -1,29 +1,31 @@
 # Getting Started
 
-Welcome to UniBooks! This guide walks you through the basics.
+This page covers what UniBooks does, how to create an account and how a first trade works.
 
 ---
 
 ## What Is UniBooks?
 
-UniBooks is a **second-hand textbook search and matching platform** built for university students in Taiwan. It is organised around ISBNs: every seller of the same book appears on a single page, so you can search, compare prices, get in touch and complete the trade in one place.
+UniBooks is a **second-hand textbook search and matching platform** for university students in Taiwan. Every seller of the same book appears on one page, so you can search, compare prices, contact a seller and arrange a meetup in one place.
 
 ---
 
 ## No Sign-in Needed to Browse
 
-You can browse and search every book without registering or signing in. You only need an account when you want to **list a book for sale**, **message a seller** or **set a waitlist notification**.
+You can browse and search books without an account. You only need to sign up and log in to **list a book**, **message a seller** or **request a book**.
 
 ---
 
 ## Creating an Account
 
-1. Go to the UniBooks home page and choose "Sign up".
-2. Enter your name, email and a password. **Any email address works**, or create the account with your **Google** account instead.
-3. We send an activation link to your inbox. Click it to activate the account, then sign in.
-4. In "Account settings", verify your **`.edu.tw` school email**. Once that is done you can list books and message sellers.
+1. Go to the UniBooks home page and choose "Sign up"
+2. Enter your name, email and a password. **Any email address works**, or create the account with your **Google** account instead
+3. We send you an activation email. Open the link in it within 24 hours to activate the account, then log in
+4. Under "Account" → "School verification", verify your **school email (.edu.tw)**. Once that is done you can list books and message sellers
 
-> **Note**: UniBooks is for current college and university students. You must verify your school email before listing or contacting sellers, and re-verify it every two years (by email again, or by signing in with your school Google account) to confirm you are still enrolled.
+Where your school allows it, you can also verify with your school Google account or a photo of your student ID.
+
+> UniBooks is for college and university students. School verification lasts two years, and we email you a reminder 30 days before it expires.
 
 ---
 
@@ -41,23 +43,36 @@ When you sign in, sign up or ask for a password-reset link, UniBooks first check
 
 ---
 
-## How It Works
+## Where to Find Things
 
-```mermaid
-flowchart LR
-    A[Search for a book] --> B{Any sellers?}
-    B -->|Yes| C[Compare price and condition]
-    C --> D[Message the seller]
-    D --> E[Agree an on-campus meetup]
-    E --> F[Trade done]
-    B -->|No| G[Set a waitlist notification]
-    G --> H[Email when a seller lists it]
-    H --> A
-```
+| Where | What you can do |
+|---|---|
+| **Find Books** | Search by title, ISBN, course or professor |
+| **Sell** | List a book to sell or give away |
+| **Messages** | Chat with buyers and sellers |
+| **Account** → "My Orders" | See your purchases and sales |
+| **Account** → "My listings" | Edit your books, take them down or put them back up |
+| **Account** → "My book requests" | See and cancel the books you have requested |
+| **Account** → "School verification" | Verify your school, or verify it again |
+| **Account** → "Account settings" | Profile, password, passkeys and deleting your account |
+
+---
+
+## Buying a Book
+
+1. **Search** by title, ISBN or course
+2. **Compare** each seller's price, condition and photos on the book page
+3. **Contact** the seller and agree a time and place
+4. **Arrange the meetup**: send a meetup request and wait for the seller to approve it
+5. **Meet**: look at the book, pay in person, then confirm receipt on UniBooks
+
+If nobody has listed the book yet, choose "Request this book" and we'll notify you when someone does.
 
 ---
 
 ## Next Steps
 
-- Read about the [trading process](/en/guide/transactions)
-- Read about the [waitlist](/en/guide/waitlist)
+- [Finding a book](/en/guide/search)
+- [Selling a book](/en/guide/listing)
+- [Trading on UniBooks](/en/guide/transactions)
+- [Book requests](/en/guide/waitlist)

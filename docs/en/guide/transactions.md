@@ -1,63 +1,60 @@
 # Trading on UniBooks
 
-UniBooks keeps it simple: **all trades happen in person, on campus.**
+All trades on UniBooks are **on-campus meetups**: buyer and seller agree a time and place, look at the book together and pay in person.
 
-## Why Meetups
+UniBooks only brings the two sides together. It doesn't handle payments, and it charges no listing fees, transaction fees or commission. How you pay is up to you and the other person.
 
-- Platform community is built for trust within a university setting
-- Zero fees, zero intermediaries
-- You can inspect the book yourself before committing any money
+---
 
-## On-Campus Meetup: Step by Step
+## From First Message to Done
 
-1. **Message the seller** — hit "Contact Seller" on a book page.
-2. **Agree on time and place** — use the in-app chat to set a convenient meeting spot. Choose a public space like a library or student lounge.
-3. **Inspect the book** — start reviewing content, check annotations or condition discrepancies.
-4. **Confirm in the app** — once verified, tip the "complete" button to end the transaction.
+1. **Contact the seller**: choose "Contact seller" on the listing, ask about the condition and agree roughly when and where to meet
+2. **Arrange the meetup**: the buyer then chooses "Arrange meetup" on the listing and "Send Meetup Request". You can request up to 10 books from the same seller at once
+3. **The seller approves**: the seller chooses "Approve" and enters the time and place, and the book becomes "Reserved". The seller can also choose "Reject"
+4. **Meet**: check the book, and pay if it matches the listing. Both sides get a reminder about an hour before
+5. **Mark as handed over**: after handing over the book, the seller chooses "Mark as Handed Over" in the order
+6. **Confirm receipt**: the buyer chooses "Confirm Received" and the order is complete. If the buyer doesn't confirm within 7 days, the order completes by itself
 
-## Basic Safety
+Both sides can follow the order under "Account" → "**My Orders**".
 
-- **Meet in public places** — library, convenience store, dorm lobby.
-- **Bring cash / your payment method** — what the seller accepts is between you.
-- **Teammates are fine** — if you're uncomfortable going alone, bring a school friend.
+---
 
-## Order Status Diagram
-
-```mermaid
-stateDiagram-v2
-   [*] --> Pending
-   Pending --> Accepted
-   Pending --> Canceled
-   Accepted --> Met
-   Met --> Completed
-   Completed --> [*]
-   Canceled --> [*]
-```
+## Order Status
 
 | Status | Meaning |
 |---|---|
-| Pending | Buyer has placed an order, waited accept |
-| Accepted | Seller confirmed; both are arranging a meet-up |
-| Met | Exchanged books in person |
-| Completed | Confirmed; order done |
-| Canceled | Canceled before meet-up, no funds exchanged |
+| **Awaiting Approval** | The buyer has sent a meetup request and the seller hasn't answered yet |
+| **Accepted** | The seller has approved, and the book is reserved for this buyer |
+| **Handed Over** | The seller has marked the book as handed over; waiting for the buyer to confirm |
+| **Completed** | The buyer confirmed receipt, or 7 days passed |
+| **Cancelled** | The buyer or seller cancelled, or the seller rejected the request |
 
-## Cancellations
+---
 
-| Who | Until |
-|---|---|
-| Buyer | Before the seller **accepts** |
-| Seller | Before the meetup date |
+## Cancelling an Order
 
-- Frequent cancellations may impact account standings
-- Shows announce community accountability
+Until the seller marks the book as handed over, either side can choose "Cancel Order" in "My Orders". The other person is told, and a cancellation can't be undone. If you can't make it, let the other person know in the chat first.
 
-## $0 price listing (Free Books)
+---
 
-Intend to give away your old book for free? Set the price to **$0**.
-- Always completely free, no charge ever
-- Zero-price titles appear in a highlighted "Free Books" section
+## Reviews and No-shows
 
-## What to Report
+Once an order is completed, both sides can give each other 1 to 5 stars and leave a comment.
 
-For suspicious or untrustworthy users or incorrect listings, see [Reporting Support](/faq)
+If the other person didn't turn up, cancel the order, then tick "No-show Report" under "Review & Report". You can send it once the agreed meetup time has passed. The number of no-shows appears on that person's profile.
+
+---
+
+## Free Books
+
+Books listed with "Give away for free" are marked "Free" in search results and on the book page. They work like any other trade: arrange a meetup and collect the book.
+
+---
+
+## Tips for Meeting Up
+
+- Choose somewhere busy, such as the library, a student lounge or a campus convenience store
+- Agree how you'll pay beforehand, and bring change if it's cash
+- For a first meetup, you can bring a friend
+
+If a listing is misleading or a conversation is inappropriate, you can [report it](/en/faq#trading).

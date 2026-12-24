@@ -1,42 +1,45 @@
-# The Waiting List
+# Book Requests
 
-Not seeing the book you need? Set a notification and let that platform track it.
+If nobody has listed the book you want, you can request it. When someone lists it, we notify you.
 
-## What Is the Waitlist?
+---
 
-UniBooks's waitlist is your subscription for any book that hasn't yet been listed for sale. Click "Notify Me" to register, and when that book appears, you'll be among the first to know.
+## Requesting a Book
 
-## How to Subscribe
+1. [Search](/en/guide/search) for the book and open its page
+2. Choose "**Request this book**". The button appears only when nobody has listed the book
+3. A request lasts 6 months by default. You can change it to "No end date" under "Account" → "My book requests"
 
-1. **Find the book** — search by ISBN, title, or course name.
-2. **Click "Notify Me"** — one tap for open subscription.
-3. **Confirm** — the system tracks the book navigation for sale, no more monitoring on your side.
+You need to sign in to request a book, but you don't need to complete school verification first. Each account can have up to 90 requests.
 
-No limit — subscribe to as many books as you like.
+---
 
-## N People Waiting
+## "N people are waiting for this book"
 
-Each book's detail page displays how many subscribers are watching. That number is a **green incentive signal** to all potential sellers telling them: "There's real demand here; put your book up." More waiters = more likely a student will list it.
+While a book has no listings, its page shows how many people have requested it. Someone who owns a copy can see that others want it, which is a good reason to sell.
 
-## Receiving a no-arrival notification
+---
 
-The instant new listing appears for a book on your waitlist, you receive toward the `.edu.tw` email:
-- Book title
-- Condition (like new / good / used / worn)
-- Price
-- Seller school
-- One-click to the purchase page
+## Getting Notified
 
-> You don't need to scan the app — suitable email alerts and. There's nothing for us. Imaginary wanted titles disappear fast.
+When someone lists the book, we email **the address you sign in with**. The system checks every 6 hours, so the email may not arrive the moment a book is listed. If several of your books become available together, they come in one email.
 
-## Managing Your Subscriptions
+The email contains the titles and a link to each book page. Open the page to see the price, condition, photos and the seller's school. You are also notified about listings at other schools, so check the seller's school before you get in touch.
 
-Go to **Personal Page** → **My Subscriptions** to view, add, or prune what you're tracking.
+To get push notifications on your phone or computer as well, turn on "Push notifications" under "Account" → "Notifications". On an iPhone, add UniBooks to your Home Screen first.
 
-## After You Got Notified
+---
 
-- **Don't wait one hour** — notifications are broadcast to everyone. Act.
-- **Condition doesn't satisfy?** Skip the listing and wait for the next.
-- **Same campus works better** — a seller from your school means you can meet quickly — the time faster.
+## Managing Your Requests
 
-UniBooks informs everyone on the waitlist equally, but the first mover reserves the book.
+Under "Account" → "**My book requests**" you can see every request, change how long it lasts or cancel it. Once you have bought the book, cancel the request to stop the notifications for it.
+
+---
+
+## Notifications by Course
+
+If you know the course but not the book, find the course under "**Browse by course**" and choose "**I have this course**". We notify you when someone at your school lists a book for it.
+
+---
+
+Next: once you've been notified, see [Trading on UniBooks](/en/guide/transactions).
