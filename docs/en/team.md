@@ -29,7 +29,7 @@ const members = [
   <VPTeamPageTitle>
     <template #title>The CycleUni Team</template>
     <template #lead>
-      UniBooks is built and operated by the CycleUni team, a group of university students who want every textbook to find its next owner before graduation.
+      UniBooks is a CycleUni product, currently built and run by one university student who wants every textbook to find its next owner.
     </template>
   </VPTeamPageTitle>
   <VPTeamMembers :members="members" />

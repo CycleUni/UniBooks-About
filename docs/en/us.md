@@ -1,47 +1,64 @@
 # About Us
 
-UniBooks is a second-hand textbook search and matching platform built specifically for university students in Taiwan.
+UniBooks is a **second-hand textbook search and matching platform** for university students in Taiwan.
 
-## Our Mission
+## What We Want to Solve
 
-Taiwan's university students face the same challenge every semester: required textbooks cost thousands of NTD, used for just one semester, then pile up on shelves. Searching for used copies on Facebook groups and Dcard means wading through a flood of unstructured posts. Sellers don't know who needs their books; buyers can't find those who are selling.
+Every term starts with a hunt for textbooks and ends with used ones left on the shelf. Second-hand sales are scattered across groups and forums: sellers don't know who is looking for their book, and buyers can't easily see what is available.
 
-UniBooks exists to solve this. We use an ISBN-structured book database to bring all sellers of the same textbook onto a single page, letting students search, compare prices, and connect in minutes.
+UniBooks organises books by ISBN and lists every seller of the same book on one page, so you can search, compare and contact a seller in one place.
 
-## Core Values
+## How We Do It
 
-### One Book, One Page
+### One book, one page
 
-Unlike general e-commerce platforms which treat each listing as a separate product, UniBooks groups every seller of the same textbook onto one shared book page. Whether there are 1 or 10 sellers offering "Calculus 8th Edition", you can compare conditions and prices on one screen.
+A typical marketplace gives each item its own page. Someone looking for a textbook wants to know who is selling that book, so UniBooks gives each book one page. However many sellers there are, you can compare prices and condition side by side.
 
-### Instant Out-of-Stock Alerts
+### Request a book nobody has listed
 
-The book you need is not yet for sale? Activative notification. When someone lists it, you will be the first to know. The page also publicly shows "N people waiting" — a buying signal that draws in sellers.
+If the book you want isn't listed yet, choose "Request this book" and we'll notify you when it is. The book page also shows how many people are waiting, so anyone with a copy knows it is wanted.
 
-### Always Free for Campus Meetups
+### No fees, and no handling of payments
 
-Students at the same university swap books on campus or in the library and complete transaction. Zero fees, zero middlemen, zero overhead.
+UniBooks charges no listing fees, transaction fees or commission. Trades are on-campus meetups: buyer and seller look at the book together, pay in person and decide between them how to pay.
 
-### Students Trust, edu.tw Credential
+### School verification
 
-Students verify their .edu.tw email. Every semester re-validation we confirm: everyone using the transaction features is a real student.
+Users verify their school with a school email (.edu.tw), a school Google account or a student ID, and verify again every two years.
 
-### Transparent Conditions
+### Clear book condition
 
-Sellers grade books on a straightforward four-tier system — Like New, No Mark, Highlights, Damaged — with real photos uploaded. The buyer sees exactly what they are getting.
+Sellers choose one of four conditions (New, Like new, Has notes or Damaged) and add photos of their own copy, so buyers know what to expect before they meet.
 
-## Why only textbooks?
+## Why Only Textbooks
 
-Books — particularly textbooks — are identified by ISBN, making it possible to group listings on one page and create a functional search Experience. A specialized market nurtures this core differentiator every single search.
+Textbooks have ISBNs, so copies of the same book can be grouped accurately, and courses and professors help you search. Keeping to textbooks lets us do that part carefully.
 
 ## The Team
 
-UniBooks is built and operated by the **CycleUni team**, a group of computer science students who lived through semester after semester of "do you still have this book?"
+UniBooks is a **CycleUni** product, currently built and run by one university student. The classroom platform [UniCou](https://unicou.app/) is also made by CycleUni.
 
-The frontend is **Angular** and the backend runs on **Cloudflare Workers**. The source is open on [GitHub](https://github.com/CycleUni/UniBooks) for anyone to read.
+The frontend is **Angular** and the backend runs on **Cloudflare Workers**. The source is on [GitHub](https://github.com/CycleUni/UniBooks).
 
 To see who is behind it, visit [the team page](/en/team).
 
+## How It Works
+
+1. **Search** by title, ISBN, course or professor
+2. **Compare** every seller's price and condition on one page
+3. **Contact** a seller and agree a time and place
+4. **Meet**, look at the book and pay in person
+5. **Confirm** receipt on UniBooks to complete the order
+
+If nobody has listed the book yet, [request it](/en/guide/waitlist).
+
+## Contact
+
+- Email: [support@unibooks.app](mailto:support@unibooks.app)
+- GitHub: [github.com/CycleUni](https://github.com/CycleUni)
+
+If you have ideas or suggestions, we'd like to hear from you.
+
 ---
 
-**Last updated: October 2026**
+*Last updated: December 2026*

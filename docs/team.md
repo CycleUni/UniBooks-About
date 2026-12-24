@@ -29,7 +29,7 @@ const members = [
   <VPTeamPageTitle>
     <template #title>CycleUni 團隊</template>
     <template #lead>
-      UniBooks 由 CycleUni 團隊開發與營運。我們是一群大學生，想讓每一本教科書在畢業前找到下一位主人。
+      UniBooks 是 CycleUni 的產品，目前由一位大學生開發與營運，希望每一本教科書都能找到下一位主人。
     </template>
   </VPTeamPageTitle>
   <VPTeamMembers :members="members" />
