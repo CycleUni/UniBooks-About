@@ -10,3 +10,8 @@
   ! Content-Type
   Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: noindex
+
+# Pull-request previews (<branch>.about-preview.unibooks.app, wrangler.jsonc) stay out of search results.
+# The host needs one more label than about-preview.unibooks.app, so this never matches unibooks.app/about.
+https://:branch.about-preview.unibooks.app/*
+  X-Robots-Tag: noindex
