@@ -1,4 +1,5 @@
-import { defineConfig } from 'vitepress'
+import { defineConfig, type HeadConfig } from 'vitepress'
+import { buildAgentMarkdown } from './agent-md.mjs'
 
 // Served under the app's own origin: a Workers Route sends unibooks.app/about*
 // to this Worker (wrangler.jsonc). `base` prefixes every asset and link, and
@@ -19,12 +20,48 @@ function pageUrl(relativePath: string): string {
   return `${SITE_ORIGIN}/${path}`
 }
 
+// For AI agents: this page in Markdown, and the index of them all (buildEnd below writes both).
+function agentLinks(relativePath: string): HeadConfig[] {
+  if (relativePath === '404.md') return []
+  const index = relativePath.startsWith('en/') ? '/about/en/llms.txt' : '/about/llms.txt'
+  return [
+    ['link', { rel: 'alternate', type: 'text/markdown', href: `${SITE_ORIGIN}/${relativePath}` }],
+    ['link', { rel: 'describedby', type: 'text/plain', href: index }]
+  ]
+}
+
 // The pages beside the guides sit at the top of each language, so each one
 // needs its own sidebar key.
 const aboutPages = ['us', 'team', 'faq', 'terms', 'privacy']
 function sidebarFor<T>(items: T, prefix: string): Record<string, T> {
   return Object.fromEntries(aboutPages.map((page) => [`${prefix}/${page}`, items]))
 }
+
+const guideSidebar = [
+  {
+    text: '使用指南',
+    items: [
+      { text: '新手上路', link: '/guide/getting-started' },
+      { text: '搜尋書籍', link: '/guide/search' },
+      { text: '刊登賣書', link: '/guide/listing' },
+      { text: '交易流程', link: '/guide/transactions' },
+      { text: '到貨通知', link: '/guide/waitlist' }
+    ]
+  }
+]
+
+const guideSidebarEn = [
+  {
+    text: 'User Guide',
+    items: [
+      { text: 'Getting Started', link: '/en/guide/getting-started' },
+      { text: 'Finding a Book', link: '/en/guide/search' },
+      { text: 'Selling a Book', link: '/en/guide/listing' },
+      { text: 'Trading', link: '/en/guide/transactions' },
+      { text: 'Book Requests', link: '/en/guide/waitlist' }
+    ]
+  }
+]
 
 const aboutSidebar = [
   {
@@ -94,6 +131,10 @@ const EMBED_SCRIPT = `try {
   }
 } catch {}`
 
+// The sidebar's groups, as the index for AI agents lists them.
+const indexGroups = (groups: { text: string; items: { link: string }[] }[]) =>
+  groups.map(({ text, items }) => ({ title: text, pages: items.map(({ link }) => link.replace(/^\/(en\/)?/, '')) }))
+
 export default defineConfig({
   title: 'UniBooks 說明中心',
   titleTemplate: ':title | UniBooks 說明中心',
@@ -136,8 +177,58 @@ export default defineConfig({
     }
     return [
       ['link', { rel: 'canonical', href: url }],
+      ...agentLinks(pageData.relativePath),
       ['script', { type: 'application/ld+json' }, JSON.stringify(ldJson).replace(/</g, '\\u003c')]
     ]
+  },
+
+  // After the pages are written: a .md beside every .html and an llms.txt per language, for AI agents (agent-md.mjs). A page
+  // that is in no sidebar group is listed under 其他 / More. A page that cannot be turned into Markdown fails the build.
+  buildEnd({ outDir }) {
+    buildAgentMarkdown({
+      dir: outDir,
+      site: `${SITE_ORIGIN}/`,
+      languages: [
+        {
+          prefix: '',
+          lang: 'zh-Hant-TW',
+          title: 'UniBooks 說明中心',
+          summary: 'UniBooks 使用指南、常見問題、服務條款與隱私權聲明',
+          notes: [`這份目錄給 AI 工具讀。每一頁都有 Markdown 版，文字與網頁相同；網址去掉結尾的 \`.md\` 就是網頁。English: [llms.txt](${SITE_ORIGIN}/en/llms.txt)`],
+          home: '首頁',
+          more: '其他',
+          groups: indexGroups([...guideSidebar, ...aboutSidebar]),
+          descriptions: { terms: 'UniBooks 服務條款全文' },
+          links: [{
+            title: '相關網站',
+            items: [
+              { text: 'UniBooks', href: 'https://unibooks.app/', note: '平台本身' },
+              { text: 'CycleUni 官網', href: 'https://cycleuni.com/llms.txt', note: 'CycleUni 與所有產品的介紹' },
+              { text: 'UniCou 說明中心', href: 'https://unicou.app/about/llms.txt', note: '課堂即時互動平台' }
+            ]
+          }]
+        },
+        {
+          prefix: 'en/',
+          lang: 'en',
+          title: 'UniBooks Help Center',
+          summary: 'UniBooks user guide, FAQ, terms of service and privacy policy',
+          notes: [`This index is for AI tools. Every page has a Markdown version with the same words; leave off the \`.md\` at the end of the address for the web page. 繁體中文: [llms.txt](${SITE_ORIGIN}/llms.txt)`],
+          home: 'Home',
+          more: 'More',
+          groups: indexGroups([...guideSidebarEn, ...aboutSidebarEn]),
+          descriptions: { terms: 'The full UniBooks terms of service' },
+          links: [{
+            title: 'Related sites',
+            items: [
+              { text: 'UniBooks', href: 'https://unibooks.app/', note: 'the platform itself' },
+              { text: 'CycleUni', href: 'https://cycleuni.com/en/llms.txt', note: 'about CycleUni and all its products' },
+              { text: 'UniCou help centre', href: 'https://unicou.app/about/en/llms.txt', note: 'live class interaction platform' }
+            ]
+          }]
+        }
+      ]
+    })
   },
 
   locales: {
@@ -175,18 +266,7 @@ export default defineConfig({
         ],
 
         sidebar: {
-          '/guide/': [
-            {
-              text: '使用指南',
-              items: [
-                { text: '新手上路', link: '/guide/getting-started' },
-                { text: '搜尋書籍', link: '/guide/search' },
-                { text: '刊登賣書', link: '/guide/listing' },
-                { text: '交易流程', link: '/guide/transactions' },
-                { text: '到貨通知', link: '/guide/waitlist' }
-              ]
-            }
-          ],
+          '/guide/': guideSidebar,
           ...sidebarFor(aboutSidebar, '')
         },
 
@@ -263,18 +343,7 @@ export default defineConfig({
         ],
 
         sidebar: {
-          '/en/guide/': [
-            {
-              text: 'User Guide',
-              items: [
-                { text: 'Getting Started', link: '/en/guide/getting-started' },
-                { text: 'Finding a Book', link: '/en/guide/search' },
-                { text: 'Selling a Book', link: '/en/guide/listing' },
-                { text: 'Trading', link: '/en/guide/transactions' },
-                { text: 'Book Requests', link: '/en/guide/waitlist' }
-              ]
-            }
-          ],
+          '/en/guide/': guideSidebarEn,
           ...sidebarFor(aboutSidebarEn, '/en')
         },
 
